@@ -51,7 +51,7 @@ INSERT INTO care_records
 INSERT INTO plant_health_records
 (user_plant_id, health_status, problems, record_date) VALUES
 (1, 'Healthy', 'No problems found', '2026-11-20'),
-(2, 'Good', 'Some leaves need attention', '2026-11-20'),
+(2, 'Poor', 'Some leaves are turning yellow', '2026-11-20'),
 (3, 'Healthy', 'Growing well', '2026-11-21'),
 (4, 'Good', 'No major problems', '2026-11-21');
 
